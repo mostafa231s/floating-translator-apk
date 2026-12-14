@@ -6,7 +6,7 @@
 
 نزّل الـ APK من صفحة الإصدارات:
 
-- [FloatingTranslator-1.0.0.apk](https://github.com/mostafa231s/floating-translator-apk/releases/download/v1.0/FloatingTranslator-1.0.0.apk)
+- [FloatingTranslator-1.1.0.apk](https://github.com/mostafa231s/floating-translator-apk/releases/download/v1.1.0/FloatingTranslator-1.1.0.apk)
 - [صفحة الإصدارات](https://github.com/mostafa231s/floating-translator-apk/releases)
 
 ## التثبيت
@@ -21,19 +21,19 @@
 
 - الأيقونة العائمة بتظهر فوق أي تطبيق.
 - اضغط عليها، اكتب أو الصق النص، واختار الاتجاه (عربي ← إنجليزي أو إنجليزي ← عربي).
-- الترجمة بتحتاج إنترنت (بتستخدم خدمة MyMemory المجانية).
+- الترجمة بتحتاج إنترنت (بتستخدم Google Translate المجاني وMyMemory احتياطي).
 
 ## المواصفات
 
 - اسم الحزمة: `com.mostafa.floatingtranslator`
-- الإصدار: 1.0.0 (versionCode 1)
+- الإصدار: 1.1.0 (versionCode 2)
 - أقل إصدار أندرويد مدعوم: 7.0 (API 26)
-- الحجم: ‎2.6 MB
+- الحجم: ‎2.7 MB
 
 ## English
 
 A small Android app that puts a floating bubble over any app and translates between Arabic and English both ways.
 
-- Download: `FloatingTranslator-1.0.0.apk` from the releases page.
-- Package: `com.mostafa.floatingtranslator` · version 1.0.0 · minSdk 26 (Android 7.0) · ~2.6 MB.
-- Needs the "display over other apps" permission and an internet connection (translation uses MyMemory's free API).
+- Download: `FloatingTranslator-1.1.0.apk` from the releases page.
+- Package: `com.mostafa.floatingtranslator` · version 1.1.0 · minSdk 26 (Android 7.0) · ~2.7 MB.
+- Needs the "display over other apps" permission and an internet connection (translation uses the free Google Translate endpoint with MyMemory as fallback).

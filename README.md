@@ -6,8 +6,8 @@
 
 نزّل الـ APK من صفحة الإصدارات:
 
-- [FloatingTranslator-1.0.0.apk](https://github.com/mostafa231s/floating-translator-apk/releases/download/v1.0/FloatingTranslator-1.0.0.apk) — من صفحة الإصدارات
-- [نسخة تانية في ملف الريبو](FloatingTranslator-1.0.0.apk)
+- [FloatingTranslator-1.0.0.apk](https://github.com/mostafa231s/floating-translator-apk/releases/download/v1.0/FloatingTranslator-1.0.0.apk)
+- [صفحة الإصدارات](https://github.com/mostafa231s/floating-translator-apk/releases)
 
 ## التثبيت
 
